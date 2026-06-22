@@ -1,0 +1,37 @@
+
+> ai-saas-platform-frontend@0.1.0 dev
+> next dev -H 127.0.0.1 -p 3000
+
+   ▲ Next.js 15.5.19
+   - Local:        http://127.0.0.1:3000
+   - Network:      http://127.0.0.1:3000
+   - Environments: .env.local
+
+ ✓ Starting...
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+ ✓ Ready in 2.4s
+ ○ Compiling / ...
+ ✓ Compiled / in 5.9s (562 modules)
+ GET / 200 in 6430ms
+ GET / 200 in 79ms
+ GET / 200 in 63ms
+ GET / 200 in 71ms
+ GET / 200 in 75ms
+ GET / 200 in 74ms
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 1236ms (634 modules)
+ GET /dashboard 200 in 1720ms
+ GET /dashboard 200 in 46ms
+ ✓ Compiled /dashboard/uploads in 434ms (645 modules)
+ GET /dashboard/uploads 200 in 574ms
+ ✓ Compiled /pricing in 347ms (656 modules)
+ GET /pricing 200 in 442ms
+ ✓ Compiled /admin in 384ms (665 modules)
+ GET /admin 200 in 477ms
+ GET /dashboard 200 in 30ms
+ GET /pricing 200 in 38ms
+[?25h
